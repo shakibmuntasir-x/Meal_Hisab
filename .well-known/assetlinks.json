@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "তোমার app এর package name",
+    "sha256_cert_fingerprints": ["D2:B7:AD:3D:11:17:DF:C7:D8:4A:5A:97:67:8B:E0:E7:31:B0:68:7C:49:BB:41:7D:BB:C9:55:0E:45:DF:67:99"]
+  }
+}]
